@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة السلامة من الحرائق | Fire Safety Game</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/games.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="language-switcher">
+        <button id="ar-btn" class="active">العربية</button>
+        <button id="en-btn">English</button>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1 class="ar">ألعاب السلامة</h1>
+                <h1 class="en">Safety Games</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html" class="ar">الرئيسية</a><a href="../index.html" class="en">Home</a></li>
+                    <li><a href="../index.html#games" class="ar">الألعاب</a><a href="../index.html#games" class="en">Games</a></li>
+                    <li><a href="../index.html#about" class="ar">عن المشروع</a><a href="../index.html#about" class="en">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="game-header">
+            <div class="container">
+                <h1 class="ar">لعبة السلامة من الحرائق</h1>
+                <h1 class="en">Fire Safety Game</h1>
+                <p class="ar">تعلم كيفية التعامل مع الحرائق والوقاية منها من خلال هذه اللعبة التفاعلية</p>
+                <p class="en">Learn how to deal with fires and prevent them through this interactive game</p>
+            </div>
+        </section>
+
+        <section class="game-content">
+            <div class="container">
+                <div class="game-instructions">
+                    <h2 class="ar">تعليمات اللعبة</h2>
+                    <h2 class="en">Game Instructions</h2>
+                    <p class="ar">في هذه اللعبة، ستتعلم كيفية التعامل مع حالات الحريق المختلفة. اختر الإجراء الصحيح في كل موقف للحصول على النقاط.</p>
+                    <p class="en">In this game, you will learn how to deal with different fire situations. Choose the correct action in each situation to earn points.</p>
+                    <button id="start-game" class="btn ar">ابدأ اللعبة</button>
+                    <button id="start-game-en" class="btn en">Start Game</button>
+                </div>
+
+                <div class="game-area" id="game-area">
+                    <!-- Game will be loaded here via JavaScript -->
+                </div>
+
+                <div class="game-result" id="game-result">
+                    <h2 class="ar">نتيجة اللعبة</h2>
+                    <h2 class="en">Game Result</h2>
+                    <p class="ar">لقد حصلت على <span id="score">0</span> نقطة من أصل <span id="total">0</span></p>
+                    <p class="en">You scored <span id="score-en">0</span> points out of <span id="total-en">0</span></p>
+                    <div class="result-message ar" id="result-message"></div>
+                    <div class="result-message en" id="result-message-en"></div>
+                    <button id="play-again" class="btn ar">العب مرة أخرى</button>
+                    <button id="play-again-en" class="btn en">Play Again</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="safety-tips">
+            <div class="container">
+                <h2 class="ar">نصائح للسلامة من الحرائق</h2>
+                <h2 class="en">Fire Safety Tips</h2>
+                
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-fire-extinguisher"></i>
+                        </div>
+                        <h3 class="ar">استخدام طفاية الحريق</h3>
+                        <h3 class="en">Using a Fire Extinguisher</h3>
+                        <p class="ar">تذكر طريقة PASS: اسحب مسمار الأمان، وجه الفوهة، اضغط على المقبض، انشر المادة المطفئة بحركة كنس.</p>
+                        <p class="en">Remember the PASS method: Pull the pin, Aim at the base, Squeeze the handle, Sweep from side to side.</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-door-open"></i>
+                        </div>
+                        <h3 class="ar">خطة الإخلاء</h3>
+                        <h3 class="en">Evacuation Plan</h3>
+                        <p class="ar">تعرف على مخارج الطوارئ في المبنى، وحدد نقطة تجمع خارج المبنى للقاء بعد الإخلاء.</p>
+                        <p class="en">Know the emergency exits in the building, and designate a meeting point outside the building for gathering after evacuation.</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-smoke-detector"></i>
+                        </div>
+                        <h3 class="ar">أجهزة إنذار الدخان</h3>
+                        <h3 class="en">Smoke Alarms</h3>
+                        <p class="ar">تأكد من وجود أجهزة إنذار الدخان في المنزل أو المدرسة، وافحصها بانتظام للتأكد من عملها.</p>
+                        <p class="en">Make sure smoke alarms are installed in your home or school, and check them regularly to ensure they are working.</p>
+                    </div>
+
+                    <div class="tip-card">
+                        <div class="tip-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3 class="ar">اتصل بالطوارئ</h3>
+                        <h3 class="en">Call Emergency</h3>
+                        <p class="ar">في حالة الحريق، اتصل برقم الطوارئ 998 للدفاع المدني، وأعط معلومات دقيقة عن الموقع.</p>
+                        <p class="en">In case of fire, call the emergency number 998 for Civil Defense, and provide accurate information about the location.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="ar">© 2025 ألعاب السلامة - جميع الحقوق محفوظة</p>
+            <p class="en">© 2025 Safety Games - All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/fire-safety.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Aid Game | لعبة الإسعافات الأولية</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/games.css">
+</head>
+<body>
+    <header class="game-header">
+        <div class="container">
+            <a href="../index.html" class="back-link">
+                <span class="en">Back to Home</span>
+                <span class="ar">العودة للرئيسية</span>
+            </a>
+            <div class="language-switch">
+                <button class="lang-btn" data-lang="en">English</button>
+                <button class="lang-btn" data-lang="ar">العربية</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="game-content">
+        <div class="container">
+            <h1 class="game-title">
+                <span class="en">First Aid Game</span>
+                <span class="ar">لعبة الإسعافات الأولية</span>
+            </h1>
+
+            <div class="game-instructions">
+                <h2>
+                    <span class="en">Instructions</span>
+                    <span class="ar">التعليمات</span>
+                </h2>
+                <p class="en">
+                    In this game, you will learn about basic first aid procedures. You will be presented with different emergency scenarios and must choose the correct first aid response. Select the best action for each situation to earn points. Try to get all answers correct!
+                </p>
+                <p class="ar">
+                    في هذه اللعبة، ستتعلم إجراءات الإسعافات الأولية الأساسية. سيتم عرض سيناريوهات طوارئ مختلفة عليك، وعليك اختيار استجابة الإسعافات الأولية الصحيحة. اختر الإجراء الأفضل لكل موقف لكسب النقاط. حاول الحصول على جميع الإجابات الصحيحة!
+                </p>
+                <button id="start-game" class="btn">
+                    <span class="en">Start Game</span>
+                    <span class="ar">ابدأ اللعبة</span>
+                </button>
+            </div>
+
+            <div class="game-area" style="display: none;">
+                <div class="scenario-container">
+                    <div class="scenario-image">
+                        <!-- Scenario image will be inserted here -->
+                    </div>
+                    <div class="scenario-text">
+                        <h3 id="scenario-title"></h3>
+                        <p id="scenario-description"></p>
+                    </div>
+                </div>
+
+                <div class="options-container">
+                    <h3>
+                        <span class="en">What should you do?</span>
+                        <span class="ar">ماذا يجب أن تفعل؟</span>
+                    </h3>
+                    <div class="options" id="options-list">
+                        <!-- Options will be inserted here -->
+                    </div>
+                </div>
+
+                <div class="feedback" style="display: none;">
+                    <div class="feedback-content">
+                        <h3 id="feedback-title"></h3>
+                        <p id="feedback-text"></p>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button id="next-btn" class="btn" style="display: none;">
+                        <span class="en">Next</span>
+                        <span class="ar">التالي</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="game-results" style="display: none;">
+                <h2>
+                    <span class="en">Game Results</span>
+                    <span class="ar">نتائج اللعبة</span>
+                </h2>
+                <div class="score-container">
+                    <p>
+                        <span class="en">Your score:</span>
+                        <span class="ar">نتيجتك:</span>
+                        <span id="final-score"></span>
+                    </p>
+                    <p id="score-message"></p>
+                </div>
+                <button id="restart-game" class="btn">
+                    <span class="en">Play Again</span>
+                    <span class="ar">العب مرة أخرى</span>
+                </button>
+            </div>
+
+            <div class="safety-tips">
+                <h2>
+                    <span class="en">First Aid Safety Tips</span>
+                    <span class="ar">نصائح السلامة للإسعافات الأولية</span>
+                </h2>
+                <ul>
+                    <li>
+                        <span class="en">Always call emergency services (911) for serious injuries.</span>
+                        <span class="ar">اتصل دائمًا بخدمات الطوارئ (997) للإصابات الخطيرة.</span>
+                    </li>
+                    <li>
+                        <span class="en">Keep a well-stocked first aid kit at home, school, and in your car.</span>
+                        <span class="ar">احتفظ بحقيبة إسعافات أولية مجهزة جيدًا في المنزل والمدرسة وفي سيارتك.</span>
+                    </li>
+                    <li>
+                        <span class="en">Learn CPR and basic first aid techniques through certified training.</span>
+                        <span class="ar">تعلم الإنعاش القلبي الرئوي وتقنيات الإسعافات الأولية الأساسية من خلال تدريب معتمد.</span>
+                    </li>
+                    <li>
+                        <span class="en">For burns, cool the area with running water for 10-15 minutes.</span>
+                        <span class="ar">للحروق، قم بتبريد المنطقة بالماء الجاري لمدة 10-15 دقيقة.</span>
+                    </li>
+                    <li>
+                        <span class="en">For bleeding, apply direct pressure with a clean cloth or bandage.</span>
+                        <span class="ar">للنزيف، ضع ضغطًا مباشرًا باستخدام قطعة قماش نظيفة أو ضمادة.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>
+                <span class="en">&copy; 2025 Safety Games - All Rights Reserved</span>
+                <span class="ar">© 2025 ألعاب السلامة - جميع الحقوق محفوظة</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/first-aid.js"></script>
+</body>
+</html>

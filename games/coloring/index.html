@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ألعاب التلوين | Coloring Games</title>
+    <link rel="stylesheet" href="../../styles/main.css">
+    <link rel="stylesheet" href="../../styles/games.css">
+    <link rel="stylesheet" href="styles/coloring.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="language-switcher">
+        <button id="ar-btn" class="active">العربية</button>
+        <button id="en-btn">English</button>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1 class="ar">ألعاب التلوين</h1>
+                <h1 class="en">Coloring Games</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../../index.html" class="ar">الرئيسية</a><a href="../../index.html" class="en">Home</a></li>
+                    <li><a href="../../index.html#games" class="ar">الألعاب</a><a href="../../index.html#games" class="en">Games</a></li>
+                    <li><a href="../../index.html#about" class="ar">عن المشروع</a><a href="../../index.html#about" class="en">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="game-intro">
+            <div class="container">
+                <div class="intro-content">
+                    <h2 class="ar">ألعاب التلوين التعليمية</h2>
+                    <h2 class="en">Educational Coloring Games</h2>
+                    <p class="ar">استمتع بتلوين الصور التعليمية المتعلقة بالسلامة والصحة</p>
+                    <p class="en">Enjoy coloring educational images related to safety and health</p>
+                </div>
+                <div class="intro-image">
+                    <img src="../../assets/images/characters/sehha.svg" alt="Sehha Character" class="character-image">
+                    <img src="../../assets/images/characters/salama.svg" alt="Salama Character" class="character-image">
+                </div>
+            </div>
+        </section>
+
+        <section class="coloring-game">
+            <div class="container">
+                <div class="coloring-controls">
+                    <div class="color-palette">
+                        <h3 class="ar">اختر لونًا</h3>
+                        <h3 class="en">Choose a color</h3>
+                        <div class="colors">
+                            <div class="color" style="background-color: #ff0000;" data-color="#ff0000"></div>
+                            <div class="color" style="background-color: #00ff00;" data-color="#00ff00"></div>
+                            <div class="color" style="background-color: #0000ff;" data-color="#0000ff"></div>
+                            <div class="color" style="background-color: #ffff00;" data-color="#ffff00"></div>
+                            <div class="color" style="background-color: #ff00ff;" data-color="#ff00ff"></div>
+                            <div class="color" style="background-color: #00ffff;" data-color="#00ffff"></div>
+                            <div class="color" style="background-color: #ffa500;" data-color="#ffa500"></div>
+                            <div class="color" style="background-color: #800080;" data-color="#800080"></div>
+                            <div class="color" style="background-color: #a52a2a;" data-color="#a52a2a"></div>
+                            <div class="color" style="background-color: #008000;" data-color="#008000"></div>
+                            <div class="color" style="background-color: #000080;" data-color="#000080"></div>
+                            <div class="color" style="background-color: #000000;" data-color="#000000"></div>
+                            <div class="color" style="background-color: #808080;" data-color="#808080"></div>
+                            <div class="color" style="background-color: #c0c0c0;" data-color="#c0c0c0"></div>
+                            <div class="color" style="background-color: #ffffff;" data-color="#ffffff"></div>
+                            <div class="color" style="background-color: #ffc0cb;" data-color="#ffc0cb"></div>
+                        </div>
+                    </div>
+                    <div class="image-selector">
+                        <h3 class="ar">اختر صورة</h3>
+                        <h3 class="en">Choose an image</h3>
+                        <select id="image-select">
+                            <option value="fire-safety" class="ar">السلامة من الحرائق</option>
+                            <option value="fire-safety" class="en">Fire Safety</option>
+                            <option value="road-safety" class="ar">السلامة المرورية</option>
+                            <option value="road-safety" class="en">Road Safety</option>
+                            <option value="lab-safety" class="ar">السلامة في المختبر</option>
+                            <option value="lab-safety" class="en">Lab Safety</option>
+                            <option value="first-aid" class="ar">الإسعافات الأولية</option>
+                            <option value="first-aid" class="en">First Aid</option>
+                        </select>
+                    </div>
+                    <div class="action-buttons">
+                        <button id="clear-btn" class="btn">
+                            <span class="ar">مسح</span>
+                            <span class="en">Clear</span>
+                        </button>
+                        <button id="save-btn" class="btn">
+                            <span class="ar">حفظ</span>
+                            <span class="en">Save</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="coloring-canvas-container">
+                    <svg id="coloring-canvas" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                        <!-- SVG content will be loaded dynamically -->
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-instructions">
+            <div class="container">
+                <h3 class="ar">تعليمات اللعبة</h3>
+                <h3 class="en">Game Instructions</h3>
+                <ul class="ar">
+                    <li>اختر صورة من القائمة المنسدلة</li>
+                    <li>اختر لونًا من لوحة الألوان</li>
+                    <li>انقر على المنطقة التي تريد تلوينها</li>
+                    <li>استخدم زر "مسح" لإعادة ضبط الصورة</li>
+                    <li>استخدم زر "حفظ" لحفظ الصورة على جهازك</li>
+                </ul>
+                <ul class="en">
+                    <li>Choose an image from the dropdown menu</li>
+                    <li>Select a color from the color palette</li>
+                    <li>Click on the area you want to color</li>
+                    <li>Use the "Clear" button to reset the image</li>
+                    <li>Use the "Save" button to save the image to your device</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="../../assets/images/ncle-logo.png" alt="National Company for Learning & Education Logo" class="ncle-logo">
+                </div>
+                <div class="footer-text">
+                    <p class="ar">© 2025 ألعاب السلامة - جميع الحقوق محفوظة</p>
+                    <p class="en">© 2025 Safety Games - All Rights Reserved</p>
+                    <p class="ar">بدعم من الشركة الوطنية للتربية والتعليم</p>
+                    <p class="en">Supported by National Company for Learning & Education</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../scripts/main.js"></script>
+    <script src="scripts/coloring.js"></script>
+</body>
+</html>

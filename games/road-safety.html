@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السلامة المرورية | Road Safety</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/games.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="language-switcher">
+        <button id="ar-btn" class="active">العربية</button>
+        <button id="en-btn">English</button>
+    </div>
+
+    <header class="game-header">
+        <div class="container">
+            <div class="logo">
+                <h1 class="ar">السلامة المرورية</h1>
+                <h1 class="en">Road Safety</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html" class="ar">الرئيسية</a><a href="../index.html" class="en">Home</a></li>
+                    <li><a href="../index.html#games" class="ar">الألعاب</a><a href="../index.html#games" class="en">Games</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="game-content">
+        <div class="container">
+            <div class="game-instructions">
+                <h2 class="ar">تعليمات اللعبة</h2>
+                <h2 class="en">Game Instructions</h2>
+                <p class="ar">في هذه اللعبة، ستواجه مواقف مختلفة متعلقة بالسلامة المرورية. اختر الإجراء الصحيح لكل موقف للحصول على النقاط. في نهاية اللعبة، ستحصل على نتيجتك ونصائح للسلامة المرورية.</p>
+                <p class="en">In this game, you will face different road safety situations. Choose the correct action for each situation to earn points. At the end of the game, you will get your score and road safety tips.</p>
+                <button id="start-game" class="btn ar">ابدأ اللعبة</button>
+                <button id="start-game" class="btn en">Start Game</button>
+            </div>
+
+            <div class="game-area" style="display: none;">
+                <div class="scenario">
+                    <div class="scenario-image">
+                        <img id="scenario-img" src="" alt="Road Safety Scenario">
+                    </div>
+                    <div class="scenario-text">
+                        <h3 id="scenario-title" class="ar"></h3>
+                        <h3 id="scenario-title-en" class="en"></h3>
+                        <p id="scenario-description" class="ar"></p>
+                        <p id="scenario-description-en" class="en"></p>
+                    </div>
+                </div>
+
+                <div class="options">
+                    <h3 class="ar">ماذا يجب أن تفعل؟</h3>
+                    <h3 class="en">What should you do?</h3>
+                    <div class="options-container">
+                        <button class="option ar" data-option="1"></button>
+                        <button class="option en" data-option="1"></button>
+                        <button class="option ar" data-option="2"></button>
+                        <button class="option en" data-option="2"></button>
+                        <button class="option ar" data-option="3"></button>
+                        <button class="option en" data-option="3"></button>
+                    </div>
+                </div>
+
+                <div class="feedback" style="display: none;">
+                    <div class="feedback-correct" style="display: none;">
+                        <h3 class="ar">إجابة صحيحة!</h3>
+                        <h3 class="en">Correct Answer!</h3>
+                        <p id="correct-feedback" class="ar"></p>
+                        <p id="correct-feedback-en" class="en"></p>
+                    </div>
+                    <div class="feedback-incorrect" style="display: none;">
+                        <h3 class="ar">إجابة خاطئة</h3>
+                        <h3 class="en">Incorrect Answer</h3>
+                        <p id="incorrect-feedback" class="ar"></p>
+                        <p id="incorrect-feedback-en" class="en"></p>
+                    </div>
+                    <button id="next-scenario" class="btn ar">التالي</button>
+                    <button id="next-scenario" class="btn en">Next</button>
+                </div>
+            </div>
+
+            <div class="game-results" style="display: none;">
+                <h2 class="ar">نتائج اللعبة</h2>
+                <h2 class="en">Game Results</h2>
+                <div class="score">
+                    <p class="ar">نتيجتك: <span id="final-score"></span> من <span id="total-scenarios"></span></p>
+                    <p class="en">Your score: <span id="final-score-en"></span> out of <span id="total-scenarios-en"></span></p>
+                </div>
+                <div class="result-message">
+                    <p id="result-message" class="ar"></p>
+                    <p id="result-message-en" class="en"></p>
+                </div>
+                <div class="safety-tips">
+                    <h3 class="ar">نصائح للسلامة المرورية</h3>
+                    <h3 class="en">Road Safety Tips</h3>
+                    <ul class="ar">
+                        <li>استخدم دائمًا معابر المشاة عند عبور الطريق</li>
+                        <li>انظر إلى اليمين واليسار قبل عبور الطريق</li>
+                        <li>ارتدِ خوذة دائمًا عند ركوب الدراجة</li>
+                        <li>استخدم حزام الأمان دائمًا في السيارة</li>
+                        <li>انتظر الحافلة المدرسية على مسافة آمنة من الطريق</li>
+                        <li>احترم إشارات المرور دائمًا</li>
+                    </ul>
+                    <ul class="en">
+                        <li>Always use pedestrian crossings when crossing the road</li>
+                        <li>Look right and left before crossing the road</li>
+                        <li>Always wear a helmet when riding a bicycle</li>
+                        <li>Always use a seatbelt in the car</li>
+                        <li>Wait for the school bus at a safe distance from the road</li>
+                        <li>Always obey traffic signals</li>
+                    </ul>
+                </div>
+                <button id="play-again" class="btn ar">العب مرة أخرى</button>
+                <button id="play-again" class="btn en">Play Again</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="ar">© 2025 ألعاب السلامة - جميع الحقوق محفوظة</p>
+            <p class="en">© 2025 Safety Games - All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/road-safety.js"></script>
+</body>
+</html>

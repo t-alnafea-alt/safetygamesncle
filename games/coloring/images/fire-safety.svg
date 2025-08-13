@@ -1,0 +1,66 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fire Extinguisher -->
+  <g id="fire-extinguisher">
+    <!-- Extinguisher Body -->
+    <path d="M300 200 L300 450 Q300 500, 350 500 L400 500 Q450 500, 450 450 L450 200 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="extinguisher-body"/>
+    
+    <!-- Extinguisher Top -->
+    <rect x="320" y="180" width="110" height="20" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="extinguisher-top"/>
+    
+    <!-- Extinguisher Nozzle -->
+    <path d="M320 180 L270 120 L250 130 L300 190" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="extinguisher-nozzle"/>
+    
+    <!-- Extinguisher Handle -->
+    <path d="M430 180 L470 150 L460 140 L420 170" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="extinguisher-handle"/>
+    
+    <!-- Extinguisher Gauge -->
+    <circle cx="375" cy="250" r="25" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="extinguisher-gauge"/>
+    
+    <!-- Gauge Needle -->
+    <line x1="375" y1="250" x2="395" y2="240" stroke="black" stroke-width="2"/>
+    
+    <!-- Extinguisher Label -->
+    <rect x="325" y="300" width="100" height="150" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="extinguisher-label"/>
+  </g>
+  
+  <!-- Fire -->
+  <g id="fire">
+    <!-- Flames -->
+    <path d="M550 450 Q580 400, 600 450 Q620 400, 640 450 Q660 400, 680 450 L680 500 L550 500 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="flames"/>
+    
+    <!-- Inner Flames -->
+    <path d="M570 450 Q590 420, 610 450 Q630 420, 660 450 L660 480 L570 480 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="inner-flames"/>
+  </g>
+  
+  <!-- Safety Character -->
+  <g id="character">
+    <!-- Head -->
+    <circle cx="150" cy="150" r="50" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="head"/>
+    
+    <!-- Safety Helmet -->
+    <path d="M100 130 Q150 80, 200 130 L190 150 L110 150 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="helmet"/>
+    
+    <!-- Eyes -->
+    <circle cx="130" cy="140" r="5" stroke="black" stroke-width="2" fill="white"/>
+    <circle cx="170" cy="140" r="5" stroke="black" stroke-width="2" fill="white"/>
+    
+    <!-- Smile -->
+    <path d="M130 170 Q150 190, 170 170" stroke="black" stroke-width="2" fill="none"/>
+    
+    <!-- Body -->
+    <path d="M150 200 L150 350 M100 230 L200 230" stroke="black" stroke-width="2" fill="none"/>
+    
+    <!-- Arms -->
+    <path d="M100 230 L50 280 M200 230 L250 280" stroke="black" stroke-width="2" fill="none"/>
+    
+    <!-- Legs -->
+    <path d="M150 350 L100 450 M150 350 L200 450" stroke="black" stroke-width="2" fill="none"/>
+    
+    <!-- Safety Vest -->
+    <path d="M100 230 L150 200 L200 230 L180 300 L120 300 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="vest"/>
+  </g>
+  
+  <!-- Text Labels -->
+  <text x="400" y="550" font-family="Arial" font-size="24" text-anchor="middle">السلامة من الحرائق</text>
+  <text x="400" y="580" font-family="Arial" font-size="20" text-anchor="middle">Fire Safety</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Laboratory Table -->
+  <g id="lab-table">
+    <rect x="100" y="350" width="600" height="30" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="table-top"/>
+    <rect x="120" y="380" width="20" height="100" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="table-leg-1"/>
+    <rect x="660" y="380" width="20" height="100" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="table-leg-2"/>
+  </g>
+  
+  <!-- Lab Equipment -->
+  <g id="lab-equipment">
+    <!-- Beaker -->
+    <path d="M200 200 L200 350 L300 350 L300 200 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="beaker"/>
+    <path d="M200 200 L220 180 L280 180 L300 200" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="beaker-top"/>
+    
+    <!-- Liquid in Beaker -->
+    <path d="M200 280 L300 280 L300 350 L200 350 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="beaker-liquid"/>
+    
+    <!-- Test Tubes -->
+    <path d="M400 200 L400 320 L420 350 L440 350 L460 320 L460 200 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="test-tube-1"/>
+    <path d="M480 200 L480 320 L500 350 L520 350 L540 320 L540 200 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="test-tube-2"/>
+    
+    <!-- Test Tube Rack -->
+    <rect x="380" y="350" width="180" height="20" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="test-tube-rack"/>
+    
+    <!-- Bunsen Burner -->
+    <rect x="600" y="320" width="40" height="30" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="burner-base"/>
+    <rect x="610" y="280" width="20" height="40" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="burner-tube"/>
+    <path d="M605 280 L635 280 L620 250 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="burner-flame"/>
+  </g>
+  
+  <!-- Safety Equipment -->
+  <g id="safety-equipment">
+    <!-- Safety Goggles -->
+    <path d="M150 100 Q200 80, 250 100 Q250 130, 200 150 Q150 130, 150 100 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="goggles"/>
+    <path d="M170 110 Q200 100, 230 110 Q230 130, 200 140 Q170 130, 170 110 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="goggles-lens"/>
+    <path d="M150 120 L130 120" stroke="black" stroke-width="2"/>
+    <path d="M250 120 L270 120" stroke="black" stroke-width="2"/>
+    
+    <!-- Lab Coat -->
+    <path d="M500 100 L450 150 L450 200 L550 200 L550 150 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="lab-coat"/>
+    <line x1="500" y1="100" x2="500" y2="200" stroke="black" stroke-width="2"/>
+    <circle cx="480" cy="170" r="5" stroke="black" stroke-width="2" fill="white"/>
+    <circle cx="520" cy="170" r="5" stroke="black" stroke-width="2" fill="white"/>
+    
+    <!-- Gloves -->
+    <path d="M600 150 Q620 140, 640 150 Q650 170, 640 190 Q620 200, 600 190 Q590 170, 600 150 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="glove"/>
+    <path d="M610 190 L605 210 M620 190 L620 210 M630 190 L635 210" stroke="black" stroke-width="2"/>
+  </g>
+  
+  <!-- Student Character -->
+  <g id="student">
+    <!-- Head -->
+    <circle cx="350" cy="100" r="30" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="student-head"/>
+    
+    <!-- Safety Goggles on Student -->
+    <path d="M330 90 Q350 80, 370 90 Q370 110, 350 120 Q330 110, 330 90 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="student-goggles"/>
+    
+    <!-- Body -->
+    <path d="M350 130 L350 250 M320 170 L380 170" stroke="black" stroke-width="2"/>
+    
+    <!-- Arms -->
+    <path d="M320 170 L290 200 M380 170 L410 200" stroke="black" stroke-width="2"/>
+    
+    <!-- Lab Coat on Student -->
+    <path d="M320 170 L350 130 L380 170 L380 230 L320 230 Z" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="student-lab-coat"/>
+  </g>
+  
+  <!-- Warning Signs -->
+  <g id="warning-signs">
+    <!-- Chemical Hazard Sign -->
+    <polygon points="700,100 730,150 670,150" stroke="black" stroke-width="2" fill="white" class="colorable" data-name="hazard-sign"/>
+    <text x="700" y="140" font-family="Arial" font-size="20" text-anchor="middle">!</text>
+  </g>
+  
+  <!-- Text Labels -->
+  <text x="400" y="550" font-family="Arial" font-size="24" text-anchor="middle">السلامة في المختبر</text>
+  <text x="400" y="580" font-family="Arial" font-size="20" text-anchor="middle">Lab Safety</text>
+</svg>

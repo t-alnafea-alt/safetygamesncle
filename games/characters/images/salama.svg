@@ -1,0 +1,145 @@
+<svg width="300" height="400" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- تدرجات لونية للواقعية -->
+    <linearGradient id="skinGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FDBCB4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8A798;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="helmetGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB6C1;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FF91A4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="shirtGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E91E63;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="eyeGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E5BBA;stop-opacity:1" />
+    </radialGradient>
+    
+    <linearGradient id="hairGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- ظلال -->
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- الخلفية -->
+  <rect width="300" height="400" fill="#FFF0F5"/>
+  
+  <!-- الجسم -->
+  <ellipse cx="150" cy="320" rx="60" ry="80" fill="url(#shirtGradient)" filter="url(#shadow)"/>
+  
+  <!-- الذراعان -->
+  <ellipse cx="90" cy="280" rx="25" ry="50" fill="url(#shirtGradient)" transform="rotate(-20 90 280)"/>
+  <ellipse cx="210" cy="280" rx="25" ry="50" fill="url(#shirtGradient)" transform="rotate(20 210 280)"/>
+  
+  <!-- اليدان -->
+  <circle cx="75" cy="320" r="18" fill="url(#skinGradient)"/>
+  <circle cx="225" cy="320" r="18" fill="url(#skinGradient)"/>
+  
+  <!-- الرقبة -->
+  <rect x="135" y="180" width="30" height="40" fill="url(#skinGradient)"/>
+  
+  <!-- الوجه -->
+  <ellipse cx="150" cy="150" rx="50" ry="60" fill="url(#skinGradient)" filter="url(#shadow)"/>
+  
+  <!-- الشعر الطويل -->
+  <path d="M 100 120 Q 80 140 85 180 Q 90 220 100 250 Q 110 240 120 220 Q 130 200 140 180 Q 145 160 150 140 Q 155 160 160 180 Q 170 200 180 220 Q 190 240 200 250 Q 210 220 215 180 Q 220 140 200 120 Q 150 100 100 120" fill="url(#hairGradient)" filter="url(#shadow)"/>
+  
+  <!-- خوذة السلامة الوردية -->
+  <path d="M 100 110 Q 150 80 200 110 Q 200 140 150 135 Q 100 140 100 110" fill="url(#helmetGradient)" filter="url(#shadow)"/>
+  
+  <!-- شريط الخوذة -->
+  <rect x="105" y="125" width="90" height="8" fill="#FF1493" rx="4"/>
+  
+  <!-- شعار السلامة على الخوذة -->
+  <circle cx="150" cy="105" r="12" fill="#FF1493"/>
+  <text x="150" y="110" text-anchor="middle" fill="white" font-family="Arial" font-size="14" font-weight="bold">!</text>
+  
+  <!-- العيون الزرقاء -->
+  <ellipse cx="135" cy="140" rx="8" ry="10" fill="white"/>
+  <ellipse cx="165" cy="140" rx="8" ry="10" fill="white"/>
+  <circle cx="135" cy="140" r="5" fill="url(#eyeGradient)"/>
+  <circle cx="165" cy="140" r="5" fill="url(#eyeGradient)"/>
+  <circle cx="137" cy="138" r="2" fill="white"/>
+  <circle cx="167" cy="138" r="2" fill="white"/>
+  
+  <!-- الرموش -->
+  <path d="M 130 132 L 128 130" stroke="#654321" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 135 131 L 135 129" stroke="#654321" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 140 132 L 142 130" stroke="#654321" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 160 132 L 158 130" stroke="#654321" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 165 131 L 165 129" stroke="#654321" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 170 132 L 172 130" stroke="#654321" stroke-width="1" stroke-linecap="round"/>
+  
+  <!-- النظارات الواقية الوردية -->
+  <ellipse cx="135" cy="140" rx="15" ry="12" fill="none" stroke="#FF69B4" stroke-width="3"/>
+  <ellipse cx="165" cy="140" rx="15" ry="12" fill="none" stroke="#FF69B4" stroke-width="3"/>
+  <line x1="150" y1="140" x2="150" y2="140" stroke="#FF69B4" stroke-width="3"/>
+  <line x1="120" y1="140" x2="110" y2="135" stroke="#FF69B4" stroke-width="2"/>
+  <line x1="180" y1="140" x2="190" y2="135" stroke="#FF69B4" stroke-width="2"/>
+  
+  <!-- الأنف -->
+  <ellipse cx="150" cy="155" rx="3" ry="5" fill="#E8A798"/>
+  
+  <!-- الفم مع ابتسامة -->
+  <path d="M 140 170 Q 150 178 160 170" fill="none" stroke="#D4756B" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- الحاجبان -->
+  <path d="M 125 130 Q 135 128 145 130" fill="none" stroke="#8B4513" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 155 130 Q 165 128 175 130" fill="none" stroke="#8B4513" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- أحمر الخدود -->
+  <ellipse cx="120" cy="160" rx="8" ry="5" fill="#FFB6C1" opacity="0.6"/>
+  <ellipse cx="180" cy="160" rx="8" ry="5" fill="#FFB6C1" opacity="0.6"/>
+  
+  <!-- شارة السلامة على القميص -->
+  <rect x="135" y="250" width="30" height="20" fill="#FFD700" rx="3"/>
+  <text x="150" y="263" text-anchor="middle" fill="#333" font-family="Arial" font-size="10" font-weight="bold">SAFETY</text>
+  
+  <!-- الساقان -->
+  <rect x="130" y="380" width="15" height="20" fill="#2C3E50"/>
+  <rect x="155" y="380" width="15" height="20" fill="#2C3E50"/>
+  
+  <!-- الحذاء الوردي -->
+  <ellipse cx="137" cy="405" rx="12" ry="8" fill="#FF69B4"/>
+  <ellipse cx="163" cy="405" rx="12" ry="8" fill="#FF69B4"/>
+  
+  <!-- تفاصيل الحذاء -->
+  <ellipse cx="137" cy="403" rx="8" ry="5" fill="#FF1493"/>
+  <ellipse cx="163" cy="403" rx="8" ry="5" fill="#FF1493"/>
+  
+  <!-- تفاصيل إضافية للواقعية -->
+  <!-- ظل تحت الذقن -->
+  <ellipse cx="150" cy="185" rx="25" ry="5" fill="#D4756B" opacity="0.3"/>
+  
+  <!-- انعكاس على النظارات -->
+  <ellipse cx="130" cy="135" rx="5" ry="3" fill="white" opacity="0.6"/>
+  <ellipse cx="160" cy="135" rx="5" ry="3" fill="white" opacity="0.6"/>
+  
+  <!-- خطوط التفاصيل على الخوذة -->
+  <path d="M 110 115 Q 150 95 190 115" fill="none" stroke="#FFB6C1" stroke-width="1" opacity="0.7"/>
+  <path d="M 115 125 Q 150 105 185 125" fill="none" stroke="#FFB6C1" stroke-width="1" opacity="0.5"/>
+  
+  <!-- خصلات شعر تظهر من تحت الخوذة -->
+  <path d="M 105 130 Q 100 135 105 140" fill="url(#hairGradient)" opacity="0.8"/>
+  <path d="M 195 130 Q 200 135 195 140" fill="url(#hairGradient)" opacity="0.8"/>
+  
+  <!-- ربطة شعر -->
+  <ellipse cx="85" cy="180" rx="8" ry="12" fill="#FF69B4" transform="rotate(-20 85 180)"/>
+  <ellipse cx="215" cy="180" rx="8" ry="12" fill="#FF69B4" transform="rotate(20 215 180)"/>
+  
+  <!-- تفاصيل ربطة الشعر -->
+  <rect x="82" y="175" width="6" height="10" fill="#FF1493" transform="rotate(-20 85 180)"/>
+  <rect x="212" y="175" width="6" height="10" fill="#FF1493" transform="rotate(20 215 180)"/>
+</svg>

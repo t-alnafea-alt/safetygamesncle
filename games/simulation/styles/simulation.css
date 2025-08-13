@@ -1,0 +1,184 @@
+/* Simulation Games Styles */
+
+/* Game Intro Section */
+.intro-content {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.intro-image {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.character-image {
+    width: 150px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.character-image:hover {
+    transform: scale(1.1);
+}
+
+/* Simulation Games Section */
+.simulation-games {
+    padding: 2rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.game-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.game-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.game-card h3 {
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+.game-card p {
+    margin-bottom: 1.5rem;
+    color: #666;
+}
+
+.game-card .btn {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: var(--border-radius);
+    transition: background-color 0.3s ease;
+}
+
+.game-card .btn:hover {
+    background-color: #3d8b40;
+}
+
+/* Simulation Features Section */
+.simulation-features {
+    padding: 3rem 0;
+    background-color: #f9f9f9;
+    margin: 3rem 0;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+}
+
+.feature-card h4 {
+    margin-bottom: 1rem;
+    color: var(--dark-color);
+}
+
+.feature-card p {
+    color: #666;
+}
+
+/* Game Instructions Section */
+.game-instructions {
+    margin: 2rem 0;
+    padding: 2rem;
+    background-color: #f0f8ff;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.game-instructions h3 {
+    margin-bottom: 1.5rem;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.game-instructions ol {
+    padding-left: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.game-instructions li {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+/* Footer Logo */
+.footer-logo {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.footer-logo img {
+    max-width: 150px;
+    height: auto;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .games-grid,
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .intro-image {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .character-image {
+        width: 120px;
+        margin-bottom: 1rem;
+    }
+    
+    .game-instructions {
+        padding: 1.5rem;
+    }
+}

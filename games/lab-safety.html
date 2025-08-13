@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Safety Game | لعبة السلامة في المختبر</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/games.css">
+</head>
+<body>
+    <header class="game-header">
+        <div class="container">
+            <a href="../index.html" class="back-link">
+                <span class="en">Back to Home</span>
+                <span class="ar">العودة للرئيسية</span>
+            </a>
+            <div class="language-switch">
+                <button class="lang-btn" data-lang="en">English</button>
+                <button class="lang-btn" data-lang="ar">العربية</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="game-content">
+        <div class="container">
+            <h1 class="game-title">
+                <span class="en">Lab Safety Game</span>
+                <span class="ar">لعبة السلامة في المختبر</span>
+            </h1>
+
+            <div class="game-instructions">
+                <h2>
+                    <span class="en">Instructions</span>
+                    <span class="ar">التعليمات</span>
+                </h2>
+                <p class="en">
+                    In this game, you will learn about laboratory safety rules and procedures. You will be shown different lab scenarios and must identify safety hazards or choose the correct safety procedures. Select the best action for each situation to earn points. Try to get all answers correct!
+                </p>
+                <p class="ar">
+                    في هذه اللعبة، ستتعلم قواعد وإجراءات السلامة في المختبر. سيتم عرض سيناريوهات مختلفة للمختبر وعليك تحديد مخاطر السلامة أو اختيار إجراءات السلامة الصحيحة. اختر الإجراء الأفضل لكل موقف لكسب النقاط. حاول الحصول على جميع الإجابات الصحيحة!
+                </p>
+                <button id="start-game" class="btn">
+                    <span class="en">Start Game</span>
+                    <span class="ar">ابدأ اللعبة</span>
+                </button>
+            </div>
+
+            <div class="game-area" style="display: none;">
+                <div class="scenario-container">
+                    <div class="scenario-image">
+                        <!-- Scenario image will be inserted here -->
+                    </div>
+                    <div class="scenario-text">
+                        <h3 id="scenario-title"></h3>
+                        <p id="scenario-description"></p>
+                    </div>
+                </div>
+
+                <div class="options-container">
+                    <h3>
+                        <span class="en">What should you do?</span>
+                        <span class="ar">ماذا يجب أن تفعل؟</span>
+                    </h3>
+                    <div class="options" id="options-list">
+                        <!-- Options will be inserted here -->
+                    </div>
+                </div>
+
+                <div class="feedback" style="display: none;">
+                    <div class="feedback-content">
+                        <h3 id="feedback-title"></h3>
+                        <p id="feedback-text"></p>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons">
+                    <button id="next-btn" class="btn" style="display: none;">
+                        <span class="en">Next</span>
+                        <span class="ar">التالي</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="game-results" style="display: none;">
+                <h2>
+                    <span class="en">Game Results</span>
+                    <span class="ar">نتائج اللعبة</span>
+                </h2>
+                <div class="score-container">
+                    <p>
+                        <span class="en">Your score:</span>
+                        <span class="ar">نتيجتك:</span>
+                        <span id="final-score"></span>
+                    </p>
+                    <p id="score-message"></p>
+                </div>
+                <button id="restart-game" class="btn">
+                    <span class="en">Play Again</span>
+                    <span class="ar">العب مرة أخرى</span>
+                </button>
+            </div>
+
+            <div class="safety-tips">
+                <h2>
+                    <span class="en">Lab Safety Tips</span>
+                    <span class="ar">نصائح السلامة في المختبر</span>
+                </h2>
+                <ul>
+                    <li>
+                        <span class="en">Always wear appropriate personal protective equipment (PPE) including safety goggles, lab coat, and gloves.</span>
+                        <span class="ar">ارتدِ دائمًا معدات الحماية الشخصية المناسبة بما في ذلك نظارات السلامة ومعطف المختبر والقفازات.</span>
+                    </li>
+                    <li>
+                        <span class="en">Know the location of safety equipment such as fire extinguishers, eyewash stations, and emergency showers.</span>
+                        <span class="ar">اعرف موقع معدات السلامة مثل طفايات الحريق ومحطات غسل العين ودشات الطوارئ.</span>
+                    </li>
+                    <li>
+                        <span class="en">Never eat, drink, or apply cosmetics in the laboratory.</span>
+                        <span class="ar">لا تأكل أو تشرب أو تضع مستحضرات التجميل في المختبر أبدًا.</span>
+                    </li>
+                    <li>
+                        <span class="en">Read all chemical labels and safety data sheets (SDS) before using any chemicals.</span>
+                        <span class="ar">اقرأ جميع ملصقات المواد الكيميائية وأوراق بيانات السلامة قبل استخدام أي مواد كيميائية.</span>
+                    </li>
+                    <li>
+                        <span class="en">Report all accidents, spills, and broken equipment to your teacher immediately.</span>
+                        <span class="ar">أبلغ عن جميع الحوادث والانسكابات والمعدات المكسورة لمعلمك على الفور.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>
+                <span class="en">&copy; 2025 Safety Games - All Rights Reserved</span>
+                <span class="ar">© 2025 ألعاب السلامة - جميع الحقوق محفوظة</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/lab-safety.js"></script>
+</body>
+</html>
